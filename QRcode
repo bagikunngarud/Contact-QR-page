@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact Leonard Dumo</title>
+<style>
+body {
+    background-color: #4a4f2f;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 60px;
+    color: #f0e7c7;
+}
+a.button {
+    display: block;
+    width: 260px;
+    margin: 20px auto;
+    padding: 18px;
+    font-size: 20px;
+    text-decoration: none;
+    border-radius: 8px;
+    background-color: #d9c48a;
+    color: #2d2d2d;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+<h2>Contact Leonard Dumo</h2>
+<p>Select your preferred app:</p>
+
+<a class="button" href="https://wa.me/18085095428" target="_blank">WhatsApp</a>
+<a class="button" href="https://signal.me/#p/+18085095428" target="_blank">Signal</a>
+
+</body>
+</html>
